@@ -52,6 +52,18 @@
     <Compile Include="Form1.Designer.cs">
       <DependentUpon>Form1.cs</DependentUpon>
     </Compile>
+    <Compile Include="Formularios\frmMatriz.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmMatriz.Designer.cs">
+      <DependentUpon>frmMatriz.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmString.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmString.Designer.cs">
+      <DependentUpon>frmString.cs</DependentUpon>
+    </Compile>
     <Compile Include="Formularios\FrmVector.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -63,6 +75,12 @@
     <Compile Include="Properties\AssemblyInfo.cs" />
     <EmbeddedResource Include="Form1.resx">
       <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmMatriz.resx">
+      <DependentUpon>frmMatriz.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmString.resx">
+      <DependentUpon>frmString.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Formularios\FrmVector.resx">
       <DependentUpon>FrmVector.cs</DependentUpon>
